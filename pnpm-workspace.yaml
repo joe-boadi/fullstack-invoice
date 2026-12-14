@@ -1,0 +1,8 @@
+allowBuilds:
+  bcrypt: true
+  sharp: true
+
+overrides:
+  '@types/react': 19.2.8
+  '@types/react-dom': 19.2.3
+  cross-spawn: 7.1.1
